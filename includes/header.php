@@ -1,5 +1,5 @@
 <?php
-$userName = $_SESSION['firstname'] ?? 'Dolphin CRM User';
+$userName = $_SESSION['full_name'] ?? 'Dolphin CRM User';
 $userRole = $_SESSION['role'] ?? 'Member';
 ?>
 <header class="top-header">
