@@ -51,6 +51,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <title>New User - Dolphin CRM</title>
     <link rel="stylesheet" href="../style.css">
+    <script src="/info2180-finalproject/ajax.js" defer></script>
 </head>
 <body>
     <h1>New User</h1>

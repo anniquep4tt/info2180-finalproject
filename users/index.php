@@ -15,6 +15,7 @@ $h = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
     <meta charset="UTF-8">
     <title>Users - Dolphin CRM</title>
     <link rel="stylesheet" href="../style.css">
+    <script src="/info2180-finalproject/ajax.js" defer></script>
 </head>
 <body>
     <h1>Users</h1>

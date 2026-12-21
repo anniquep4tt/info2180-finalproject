@@ -2,7 +2,6 @@
 session_start();
 require_once '../includes/db.php';
 
-// Must be logged in (swap for includes/auth.php once it exists)
 if (!isset($_SESSION['user_id'])) {
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         http_response_code(401);
@@ -15,7 +14,7 @@ if (!isset($_SESSION['user_id'])) {
 }
 
 $titles = ['Mr', 'Mrs', 'Ms', 'Dr', 'Prof'];
-$types  = ['Sales Lead', 'Support'];   // must match the values in schema.sql
+$types  = ['Sales Lead', 'Support'];   
 
 // ---------- Handle the AJAX POST ----------
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -68,7 +67,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     exit;
 }
 
-// ---------- Load users for the "Assigned To" dropdown ----------
 $users = $conn->query('SELECT id, firstname, lastname FROM users ORDER BY firstname')
               ->fetchAll(PDO::FETCH_ASSOC);
 ?>
@@ -78,6 +76,7 @@ $users = $conn->query('SELECT id, firstname, lastname FROM users ORDER BY firstn
     <meta charset="UTF-8">
     <title>New Contact - Dolphin CRM</title>
     <link rel="stylesheet" href="../style.css">
+    <script src="/info2180-finalproject/ajax.js" defer></script>
 </head>
 <body>
     <h1>New Contact</h1>
