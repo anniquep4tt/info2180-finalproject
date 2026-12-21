@@ -1,9 +1,6 @@
-
-
 CREATE DATABASE IF NOT EXISTS dolphin_crm;
 
 USE dolphin_crm;
-
 
 -- 1. USERS TABLE
 CREATE TABLE Users (
